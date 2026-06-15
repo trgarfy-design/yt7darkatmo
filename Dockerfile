@@ -14,7 +14,7 @@ RUN wget -q -O /runpod-volume/models/loras/zavy_dark_atmospheric_contrast_sdxl.s
 
 # Juggernaut XL v9 Checkpoint (Optimized for atmospheric/dark realism)
 RUN wget -q -O /runpod-volume/models/checkpoints/juggernaut_xl_v9.safetensors \
-    "https://huggingface.co/RunDiffusion/Juggernaut-XL-v9/resolve/main/JuggernautXL_v9_RunDiffusionPhoto2.safetensors" \
+    "https://huggingface.co/RunDiffusion/Juggernaut-XL-v9/resolve/main/Juggernaut-XL_v9_RunDiffusionPhoto_v2.safetensors" \
     && cp /runpod-volume/models/checkpoints/juggernaut_xl_v9.safetensors \
           /comfyui/models/checkpoints/juggernaut_xl_v9.safetensors \
     && echo "Checkpoint: $(ls -lh /runpod-volume/models/checkpoints/juggernaut_xl_v9.safetensors)"
